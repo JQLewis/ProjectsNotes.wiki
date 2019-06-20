@@ -1,1 +1,1 @@
-[1. 协程](https://github.com/JQLewis/KotlinNotes/wiki/Kotlin%E5%8D%8F%E7%A8%8B)  
+[1. 全屏模式下show AlertDialog](https://github.com/JQLewis/KotlinNotes/wiki/Kotlin%E5%8D%8F%E7%A8%8B)  
