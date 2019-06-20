@@ -1,1 +1,1 @@
-[1. 全屏模式下show AlertDialog](https://github.com/JQLewis/KotlinNotes/wiki/Kotlin%E5%8D%8F%E7%A8%8B)  
+[1. 全屏模式下show AlertDialog](https://github.com/JQLewis/ProjectsNotes/wiki/%E5%85%A8%E5%B1%8F%E6%A8%A1%E5%BC%8F%E4%B8%8B-show-AlertDialog)  
