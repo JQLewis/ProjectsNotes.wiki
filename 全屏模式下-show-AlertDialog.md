@@ -15,3 +15,42 @@
     SystemBarHelper.hideNavigationBar(window);
     SystemBarHelper.clearFocusNotAle(window);
     ```
+- 其中SystemBarHelper中的方法如下所示：
+    ```java
+    /**
+     * 和{@link SystemBarHelper#clearFocusNotAle(Window)} 成对使用
+     *
+     * @param window
+     */
+    public static void focusNotAle(Window window) {
+        if (null != window) {
+            window.setFlags(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE, WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE);
+        }
+    }
+
+    public static void clearFocusNotAle(Window window) {
+        if (null != window) {
+            window.clearFlags(WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE);
+        }
+    }
+
+    /**
+     * 隐藏虚拟栏，进入沉浸式，目前适用于全屏模式下展示dialog
+     *
+     * @param window
+     */
+    public static void hideNavigationBar(final Window window) {
+        if (null == window) {
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
+            int uiOptions = View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+                    | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION
+                    | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                    | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
+                    | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
+                    | View.SYSTEM_UI_FLAG_FULLSCREEN;
+            window.getDecorView().setSystemUiVisibility(uiOptions);
+        }
+    }
+    ```
