@@ -1,2 +1,3 @@
 [1. 全屏模式下show AlertDialog](https://github.com/JQLewis/ProjectsNotes/wiki/%E5%85%A8%E5%B1%8F%E6%A8%A1%E5%BC%8F%E4%B8%8B-show-AlertDialog)  
-[2. 系统状态栏和导航栏的适配工具类](https://github.com/JQLewis/ProjectsNotes/wiki/%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E6%A0%8F%E5%92%8C%E5%AF%BC%E8%88%AA%E6%A0%8F%E7%9A%84%E9%80%82%E9%85%8D%E5%B7%A5%E5%85%B7%E7%B1%BB)
+[2. 系统状态栏和导航栏的适配工具类](https://github.com/JQLewis/ProjectsNotes/wiki/%E7%B3%BB%E7%BB%9F%E7%8A%B6%E6%80%81%E6%A0%8F%E5%92%8C%E5%AF%BC%E8%88%AA%E6%A0%8F%E7%9A%84%E9%80%82%E9%85%8D%E5%B7%A5%E5%85%B7%E7%B1%BB)  
+[刘海屏适配的工具类](https://github.com/JQLewis/ProjectsNotes/wiki/%E5%88%98%E6%B5%B7%E5%B1%8F%E9%80%82%E9%85%8D%E7%9A%84%E5%B7%A5%E5%85%B7%E7%B1%BB)
